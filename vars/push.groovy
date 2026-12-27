@@ -1,4 +1,4 @@
-def call(String ImageName, String ImageTag, Stging DockerHubUser){
+def call(String ImageName, String ImageTag, string DockerHubUser){
   withCredentials([usernamePassword(
             credentialsId: "dockerHubCred",
             passwordVariable: "dockerHubPass",
